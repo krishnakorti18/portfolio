@@ -41,4 +41,4 @@ SQL-based data extraction and analysis; Python data cleaning, transformation and
 Bachelor of Commerce (Financial Management), Rani Channamma University, 2018.
 
 ## File status
-The Employee & Payroll SQL schema is committed. Project pages are being organised individually. Original PBIX files, other source scripts, datasets, and screenshots are not included unless explicitly linked on a project page; they must be reviewed for data privacy, confidentiality, licensing, and GitHub file-size suitability before upload. Metrics shown in project materials must be reconciled with the final PBIX before public claims are made.
+The Employee & Payroll SQL schema is committed. Individual project pages are organised by dashboard and subject area. Original PBIX files, other source scripts, datasets, and screenshots are not included unless explicitly linked on a project page; they must be reviewed for data privacy, confidentiality, licensing, and GitHub file-size suitability before upload. Metrics shown in project materials must be reconciled with the final PBIX before public claims are made.
