@@ -30,6 +30,15 @@ Bengaluru, India · [LinkedIn](https://www.linkedin.com/in/krishna-korti-716b531
 - [Python Data Preparation & ETL](python/README.md)
 - [Excel Reporting & Analysis](excel/README.md)
 
+## Independent Practice Projects
+
+These extra projects are original portfolio demos built with generated synthetic data. They are separate from professional/client work.
+
+- [Customer Churn Prediction — Python / Machine Learning](practice-projects/customer-churn-prediction/README.md)
+- [Marketing Campaign ROI — SQL / Python](practice-projects/marketing-campaign-roi/README.md)
+- [Inventory Reorder Analysis — SQL / Python](practice-projects/inventory-reorder-analysis/README.md)
+- [View all practice projects](practice-projects/README.md)
+
 ## Skills
 Power BI, DAX, Power Query, data modelling, SQL Server, MySQL, T-SQL, Python, Pandas, NumPy, ETL, Advanced Excel, PivotTables, VBrand, Tableau, Streamlit, GitHub.
 
