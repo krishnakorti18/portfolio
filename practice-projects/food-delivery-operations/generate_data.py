@@ -19,7 +19,7 @@ def main() -> None:
     restaurant = rng.choice(restaurant_ids, size=n)
     base_date = pd.Timestamp("2025-07-01")
     dates = base_date + pd.to_timedelta(rng.integers(0, 180, size=n), unit="D")
-    hours = rng.choice(np.arange(8, 24), size=n, p=np.array([1,1,1,1,1,1,1,1,1,1.2,1.5,1.8,2,1.8,1.5,1.2]) / 20.8)
+    hours = rng.choice(np.arange(8, 24), size=n, p=np.array([1,1,1,1,1,1,1,1,1,1.2,1.5,1.8,2,1.8,1.5,1.2]) / 20.0)
     minutes = rng.integers(0, 60, size=n)
     order_times = dates + pd.to_timedelta(hours, unit="h") + pd.to_timedelta(minutes, unit="m")
 
