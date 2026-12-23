@@ -15,6 +15,15 @@ Python and SQL Server. Includes synthetic campaign generation and SQL analysis f
 ### 3. [Inventory Reorder & Stockout Analysis](inventory-reorder-analysis/README.md)
 Python and SQL Server. Includes synthetic inventory snapshots, reorder-point logic, days-of-cover calculations, and warehouse/category stock analysis.
 
+### 4. [Retail Sales & Customer Segmentation](retail-sales-customer-segmentation/README.md)
+Python and SQL Server. Includes retail sales and profit analysis, monthly trends, and an RFM-style customer segmentation.
+
+### 5. [Food Delivery Operations Analysis](food-delivery-operations/README.md)
+Python and SQL Server. Includes delivery-time, cancellation, on-time performance, city, restaurant, and partner analysis.
+
+### 6. [Monthly Budget vs Actual Expense Analysis](budget-vs-actual-expenses/README.md)
+Python and SQL Server. Includes category-level and monthly expense-versus-budget analysis using fictional INR data.
+
 ## How to use
 Open each project README for prerequisites and step-by-step run instructions. Generated datasets and model outputs are created locally when the scripts run and are excluded from Git.
 
