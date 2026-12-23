@@ -37,6 +37,9 @@ These extra projects are original portfolio demos built with generated synthetic
 - [Customer Churn Prediction — Python / Machine Learning](practice-projects/customer-churn-prediction/README.md)
 - [Marketing Campaign ROI — SQL / Python](practice-projects/marketing-campaign-roi/README.md)
 - [Inventory Reorder Analysis — SQL / Python](practice-projects/inventory-reorder-analysis/README.md)
+- [Retail Sales & Customer Segmentation — SQL / Python](practice-projects/retail-sales-customer-segmentation/README.md)
+- [Food Delivery Operations — SQL / Python](practice-projects/food-delivery-operations/README.md)
+- [Budget vs Actual Expenses — SQL / Python](practice-projects/budget-vs-actual-expenses/README.md)
 - [View all practice projects](practice-projects/README.md)
 
 ## Skills
